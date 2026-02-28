@@ -18,7 +18,6 @@
 - 🧩 Gosto de resolver problemas reais usando dados
 - 📈 Experiência com análises descritivas, exploratórias e métricas de negócio
 - 🎯 Buscando **estágio ou primeira oportunidade** na área de dados
-
 ---
 
 ## 🛠️ Tecnologias & Ferramentas
